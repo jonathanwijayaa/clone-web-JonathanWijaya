@@ -3,7 +3,7 @@ import heroImage from '../assets/hero-img.png';
 
 const Hero = () => {
   return (
-    <section className="bg-gradient-hero text-primary-foreground py-20 lg:py-32 relative overflow-hidden">
+    <section className="text-primary py-20 lg:py-32 relative overflow-hidden">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
@@ -14,12 +14,12 @@ const Hero = () => {
                 Creativity
               </span>
             </h1>
-            <p className="text-lg lg:text-xl text-primary-foreground/90 leading-relaxed">
+            <p className="text-lg lg:text-xl text-primary/90 leading-relaxed">
               Harnessing the power of our Coding Collective to build solutions for
               your business needs.
             </p>
             <div className="pt-4">
-              <Button variant="hero" size="xl">
+              <Button variant="cta" size="xl">
                 Get a free consult
               </Button>
             </div>

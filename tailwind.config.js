@@ -21,6 +21,7 @@ export default {
         ring: "hsl(var(--ring))",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
+        textPutih: "hsl(var(--text-putih))",
 
         primary: {
           DEFAULT: "hsl(var(--primary))",
